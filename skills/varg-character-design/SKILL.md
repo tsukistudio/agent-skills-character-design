@@ -149,3 +149,15 @@ Per-model reference fields (Kling elements, Wan 3, Vidu, Omni Flash, MiniMax H3,
 - [references/realism.md](references/realism.md): real skin, unusual bodies, upscalers
 - [references/styles.md](references/styles.md): famous looks without IP names
 - [references/sources.md](references/sources.md): creators, guides and posts
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `varg-character-absurd` → `references/merged-varg-character-absurd.md`
+- `varg-character-beautiful-woman` → `references/merged-varg-character-beautiful-woman.md`
+- `varg-character-big-guy` → `references/merged-varg-character-big-guy.md`
+- `varg-character-cartoon` → `references/merged-varg-character-cartoon.md`
+- `varg-character-cringe` → `references/merged-varg-character-cringe.md`
+- `varg-character-fitness` → `references/merged-varg-character-fitness.md`
+- `varg-character-grandma` → `references/merged-varg-character-grandma.md`
+- `varg-character-keynote` → `references/merged-varg-character-keynote.md`
